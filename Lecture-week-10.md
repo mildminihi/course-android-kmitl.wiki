@@ -29,3 +29,5 @@ code ที่เราเขียนมี test มาครอบคลุม
 บรรทัดที่ 27 ระบุเวอร์ชั่นของ Jacoco
 
 ตั้งแต่บรรทัดที่ 42 ลงมา fullcoveragereport รวมทั้ง unittest และ uitest มารวมกันให้
+
+gradlew tasks ลิสว่ามี task ไรบ้าง
